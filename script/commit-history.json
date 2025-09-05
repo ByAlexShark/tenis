@@ -133,12 +133,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "994371dd3cf35907023579002b18ad59fd79788a",
     "author": "ByAlexShark",
     "commit": {
       "date": "2025-09-05T03:53:40.000Z",
       "message": "Implementación: Jugador 2 anota y marcador es 15-15",
-      "url": "https://github.com/ByAlexShark/tenis/commit/HEAD"
+      "url": "https://github.com/ByAlexShark/tenis/commit/994371dd3cf35907023579002b18ad59fd79788a"
     },
     "stats": {
       "total": 36,
@@ -148,6 +148,25 @@
     },
     "coverage": 88,
     "test_count": 8,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "ByAlexShark",
+    "commit": {
+      "date": "2025-09-05T03:54:50.000Z",
+      "message": "Implementación: Manejar marcador 'Deuce'",
+      "url": "https://github.com/ByAlexShark/tenis/commit/HEAD"
+    },
+    "stats": {
+      "total": 17,
+      "additions": 17,
+      "deletions": 0,
+      "date": "2025-09-05"
+    },
+    "coverage": 89.29,
+    "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
   }

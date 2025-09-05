@@ -18,4 +18,15 @@ describe('Tennis Score Tests', () => {
     score.player2Scores();
     expect(score.getScore()).toBe('15-15');
   });
+
+  test('Cuando ambos jugadores lleguen a 40-40, el marcador debe ser Deuce', () => {
+    const score = new TennisScore();
+    score.player1Scores(); // 15
+    score.player2Scores(); // 15
+    score.player1Scores(); // 30
+    score.player2Scores(); // 30
+    score.player1Scores(); // 40
+    score.player2Scores(); // 40
+    expect(score.getScore()).toBe('Deuce');
+  });
 });

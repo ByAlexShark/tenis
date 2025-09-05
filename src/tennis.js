@@ -5,6 +5,12 @@ class TennisScore {
   }
 
   getScore() {
+    if (this.player1Score >= 3 && this.player2Score >= 3) {
+      if (this.player1Score === this.player2Score) {
+        return 'Deuce';
+      }
+    }
+
     let score = '';
     score += this.scoreToString(this.player1Score) + '-';
     score += this.scoreToString(this.player2Score);
