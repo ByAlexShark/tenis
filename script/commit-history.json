@@ -95,12 +95,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "47e6bbbc57fc1c969569cb69e0bd0982ccef68a9",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-08-28T21:14:29.000Z",
       "message": "Doc: Explicacion de las reglas para mostrar el score",
-      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/47e6bbbc57fc1c969569cb69e0bd0982ccef68a9"
     },
     "stats": {
       "total": 40,
@@ -110,6 +110,25 @@
     },
     "coverage": 100,
     "test_count": 5,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "ByAlexShark",
+    "commit": {
+      "date": "2025-09-05T03:52:32.000Z",
+      "message": "Implementación: Jugador 1 anota y marcador es 15-Love",
+      "url": "https://github.com/ByAlexShark/tenis/commit/HEAD"
+    },
+    "stats": {
+      "total": 2105,
+      "additions": 1060,
+      "deletions": 1045,
+      "date": "2025-09-05"
+    },
+    "coverage": 100,
+    "test_count": 6,
     "failed_tests": 0,
     "conclusion": "success"
   }
